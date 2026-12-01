@@ -112,9 +112,9 @@ def health_check():
     }
 
 
-# Endpoint verifikasi URL (versi deskripsi link)
+# Endpoint verifikasi URL 
 # Mengembalikan gambaran tentang link: jenis situs, negara server,
-# dan tanggal domain terdaftar. Tidak ada skor risiko.
+# dan tanggal domain terdaftar.
 @app.post("/verify-link", tags=["Security Tools"])
 async def verify_link(data: URLRequest):
 

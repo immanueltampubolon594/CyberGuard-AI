@@ -17,3 +17,8 @@ backend/voice/results/transkrip/
 backend/voice/results/analisis_audio/
 # Database lokasi IP untuk fitur Verifikasi (diunduh otomatis, lihat services/threat/data_ip.py)
 backend/services/threat/data/
+
+# Model hasil fine-tuning (1,26 GB) - jangan masuk GitHub
+backend/voice/models/best_model.pt
+
+/Models/

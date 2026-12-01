@@ -30,7 +30,7 @@ from .transcriber import MODEL_DEFAULT, TranskripsiError, transkripsi
 
 AMBANG_PENIPUAN = 60
 AMBANG_MENCURIGAKAN = 30
-DETIK_ANALISIS_SUARA = 30        # pendeteksi suara hanya membaca 30 detik pertama
+DETIK_ANALISIS_SUARA = 4         # model baru hanya membaca 4 detik pertama (lihat authenticity_ft.py)
 
 # "Gerbang permintaan": penipuan selalu meminta/menekan pendengar. Jika Gemini menilai TIDAK ADA
 # permintaan berisiko, isi tidak boleh berlabel mencurigakan/penipuan

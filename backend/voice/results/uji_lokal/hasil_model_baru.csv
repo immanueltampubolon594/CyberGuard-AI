@@ -1,0 +1,121 @@
+sumber,jawaban_benar,file,skor_sintetis,label_model,benar,detik
+Eleven Labs,sintetis,ELF001.mp3,0.975,sintetis,True,0.97
+Eleven Labs,sintetis,ELF002.mp3,0.9506,asli,False,0.73
+Eleven Labs,sintetis,ELF004.mp3,0.9733,sintetis,True,0.75
+Eleven Labs,sintetis,ELF005.mp3,0.9495,asli,False,0.74
+Eleven Labs,sintetis,ELF007.mp3,0.9734,sintetis,True,0.73
+Eleven Labs,sintetis,ELF008.mp3,0.9735,sintetis,True,0.77
+Eleven Labs,sintetis,ELF010.mp3,0.9723,sintetis,True,0.74
+Eleven Labs,sintetis,ELF011.mp3,0.9735,sintetis,True,0.75
+Eleven Labs,sintetis,ELF013.mp3,0.9692,sintetis,True,0.81
+Eleven Labs,sintetis,ELF014.mp3,0.9744,sintetis,True,0.79
+Eleven Labs,sintetis,ELF016.mp3,0.9726,sintetis,True,0.81
+Eleven Labs,sintetis,ELF017.mp3,0.9736,sintetis,True,0.79
+Eleven Labs,sintetis,ELF019.mp3,0.967,sintetis,True,0.78
+Eleven Labs,sintetis,ELF020.mp3,0.9729,sintetis,True,0.77
+Eleven Labs,sintetis,ELF022.mp3,0.9733,sintetis,True,0.78
+Eleven Labs,sintetis,ELF023.mp3,0.9679,sintetis,True,0.76
+Eleven Labs,sintetis,ELF025.mp3,0.9712,sintetis,True,0.74
+Eleven Labs,sintetis,ELF026.mp3,0.9746,sintetis,True,0.78
+Eleven Labs,sintetis,ELF028.mp3,0.9688,sintetis,True,0.74
+Eleven Labs,sintetis,ELF029.mp3,0.9692,sintetis,True,0.77
+Eleven Labs,sintetis,ELN001.mp3,0.9686,sintetis,True,0.77
+Eleven Labs,sintetis,ELN002.mp3,0.9753,sintetis,True,0.77
+Eleven Labs,sintetis,ELN004.mp3,0.949,asli,False,0.76
+Eleven Labs,sintetis,ELN005.mp3,0.9718,sintetis,True,0.75
+Eleven Labs,sintetis,ELN007.mp3,0.9485,asli,False,0.74
+Eleven Labs,sintetis,ELN008.mp3,0.9697,sintetis,True,0.76
+Eleven Labs,sintetis,ELN010.mp3,0.9743,sintetis,True,0.77
+Eleven Labs,sintetis,ELN011.mp3,0.9697,sintetis,True,0.76
+Eleven Labs,sintetis,ELN013.mp3,0.9719,sintetis,True,0.76
+Eleven Labs,sintetis,ELN014.mp3,0.9733,sintetis,True,0.77
+Eleven Labs,sintetis,ELN016.mp3,0.9654,asli,False,0.8
+Eleven Labs,sintetis,ELN017.mp3,0.9639,asli,False,0.74
+Eleven Labs,sintetis,ELN019.mp3,0.9721,sintetis,True,0.73
+Eleven Labs,sintetis,ELN020.mp3,0.9714,sintetis,True,0.77
+Eleven Labs,sintetis,ELN022.mp3,0.9653,asli,False,0.8
+Eleven Labs,sintetis,ELN023.mp3,0.9246,asli,False,0.79
+Eleven Labs,sintetis,ELN025.mp3,0.9747,sintetis,True,0.77
+Eleven Labs,sintetis,ELN026.mp3,0.9715,sintetis,True,0.76
+Eleven Labs,sintetis,ELN028.mp3,0.9743,sintetis,True,0.76
+Eleven Labs,sintetis,ELN029.mp3,0.9746,sintetis,True,0.78
+mms,sintetis,MMS002.wav,0.9744,sintetis,True,0.76
+mms,sintetis,MMS006.wav,0.9743,sintetis,True,0.74
+mms,sintetis,MMS012.wav,0.9733,sintetis,True,0.75
+mms,sintetis,MMS019.wav,0.9748,sintetis,True,0.73
+mms,sintetis,MMS026.wav,0.9741,sintetis,True,0.74
+mms,sintetis,MMS040.wav,0.9748,sintetis,True,0.72
+mms,sintetis,MMS045.wav,0.9742,sintetis,True,0.75
+mms,sintetis,MMS050.wav,0.9741,sintetis,True,0.76
+mms,sintetis,MMS058.wav,0.9737,sintetis,True,0.74
+mms,sintetis,MMS065.wav,0.9752,sintetis,True,0.74
+mms,sintetis,MMS077.wav,0.9757,sintetis,True,0.74
+mms,sintetis,MMS087.wav,0.9749,sintetis,True,0.74
+mms,sintetis,MMS098.wav,0.9733,sintetis,True,0.72
+mms,sintetis,MMS106.wav,0.9754,sintetis,True,0.71
+mms,sintetis,MMS111.wav,0.9731,sintetis,True,0.75
+mms,sintetis,MMS118.wav,0.9756,sintetis,True,0.73
+mms,sintetis,MMS127.wav,0.9752,sintetis,True,0.78
+mms,sintetis,MMS136.wav,0.9749,sintetis,True,0.75
+mms,sintetis,MMS145.wav,0.9755,sintetis,True,0.77
+mms,sintetis,MMS153.wav,0.9731,sintetis,True,0.75
+mms,sintetis,MMS001.wav,0.975,sintetis,True,0.75
+mms,sintetis,MMS014.wav,0.9752,sintetis,True,0.79
+mms,sintetis,MMS024.wav,0.9753,sintetis,True,0.75
+mms,sintetis,MMS031.wav,0.974,sintetis,True,0.74
+mms,sintetis,MMS037.wav,0.976,sintetis,True,0.79
+mms,sintetis,MMS046.wav,0.9759,sintetis,True,0.76
+mms,sintetis,MMS057.wav,0.9755,sintetis,True,0.77
+mms,sintetis,MMS067.wav,0.9748,sintetis,True,0.77
+mms,sintetis,MMS072.wav,0.9751,sintetis,True,0.65
+mms,sintetis,MMS080.wav,0.9758,sintetis,True,0.74
+mms,sintetis,MMS088.wav,0.9759,sintetis,True,0.69
+mms,sintetis,MMS095.wav,0.9755,sintetis,True,0.75
+mms,sintetis,MMS102.wav,0.9761,sintetis,True,0.75
+mms,sintetis,MMS115.wav,0.9753,sintetis,True,0.74
+mms,sintetis,MMS120.wav,0.9749,sintetis,True,0.76
+mms,sintetis,MMS130.wav,0.9738,sintetis,True,0.74
+mms,sintetis,MMS135.wav,0.9749,sintetis,True,0.72
+mms,sintetis,MMS142.wav,0.9745,sintetis,True,0.74
+mms,sintetis,MMS151.wav,0.9746,sintetis,True,0.8
+mms,sintetis,MMS158.wav,0.9756,sintetis,True,0.74
+youtube,asli,purbaya_0000.wav,0.9743,sintetis,False,0.75
+youtube,asli,purbaya_0005.wav,0.9722,sintetis,False,0.76
+youtube,asli,purbaya_0010.wav,0.973,sintetis,False,0.76
+youtube,asli,purbaya_0015.wav,0.9733,sintetis,False,0.76
+youtube,asli,purbaya_0020.wav,0.9703,sintetis,False,0.74
+youtube,asli,purbaya_0026.wav,0.9735,sintetis,False,0.76
+youtube,asli,purbaya_0031.wav,0.9747,sintetis,False,0.75
+youtube,asli,purbaya_0036.wav,0.9751,sintetis,False,0.75
+youtube,asli,purbaya_0041.wav,0.9742,sintetis,False,0.74
+youtube,asli,purbaya_0046.wav,0.975,sintetis,False,0.75
+youtube,asli,purbaya_0052.wav,0.9746,sintetis,False,0.74
+youtube,asli,purbaya_0057.wav,0.9756,sintetis,False,0.74
+youtube,asli,purbaya_0062.wav,0.9728,sintetis,False,0.75
+youtube,asli,purbaya_0067.wav,0.973,sintetis,False,0.77
+youtube,asli,purbaya_0072.wav,0.9703,sintetis,False,0.76
+youtube,asli,purbaya_0078.wav,0.9741,sintetis,False,0.76
+youtube,asli,purbaya_0083.wav,0.9756,sintetis,False,0.75
+youtube,asli,purbaya_0088.wav,0.9731,sintetis,False,0.76
+youtube,asli,purbaya_0093.wav,0.9732,sintetis,False,0.76
+youtube,asli,purbaya_0098.wav,0.9747,sintetis,False,0.75
+manusia_penipuan,asli,WhatsApp Audio 2026-11-16 at 09.26.27.mp3,0.1862,asli,True,0.8
+manusia_penipuan,asli,WhatsApp Audio 2026-11-16 at 09.26.43.mp3,0.1572,asli,True,0.82
+manusia_penipuan,asli,WhatsApp Audio 2026-11-16 at 09.26.49.mp3,0.1578,asli,True,0.75
+manusia_penipuan,asli,WhatsApp Audio 2026-11-16 at 09.26.51.mp3,0.9063,asli,True,0.81
+manusia_penipuan,asli,WhatsApp Audio 2026-11-16 at 09.26.52 (1).mp3,0.859,asli,True,0.8
+manusia_penipuan,asli,WhatsApp Audio 2026-11-16 at 09.26.52 (2).mp3,0.9113,asli,True,0.8
+manusia_penipuan,asli,WhatsApp Audio 2026-11-16 at 09.26.52 (3).mp3,0.1891,asli,True,0.8
+manusia_penipuan,asli,WhatsApp Audio 2026-11-16 at 09.26.52 (4).mp3,0.916,asli,True,0.82
+manusia_penipuan,asli,WhatsApp Audio 2026-11-16 at 09.26.52 (5).mp3,0.1481,asli,True,0.79
+manusia_penipuan,asli,WhatsApp Audio 2026-11-16 at 09.26.52 (6).mp3,0.2203,asli,True,0.82
+manusia_penipuan,asli,WhatsApp Audio 2026-11-16 at 09.26.52 (7).mp3,0.1844,asli,True,0.81
+manusia_penipuan,asli,WhatsApp Audio 2026-11-16 at 09.26.52.mp3,0.5891,asli,True,0.82
+manusia_penipuan,asli,WhatsApp Audio 2026-11-16 at 09.26.53 (1).mp3,0.8626,asli,True,0.8
+manusia_penipuan,asli,WhatsApp Audio 2026-11-16 at 09.26.53 (2).mp3,0.655,asli,True,0.85
+manusia_penipuan,asli,WhatsApp Audio 2026-11-16 at 09.26.53 (3).mp3,0.1421,asli,True,0.8
+manusia_penipuan,asli,WhatsApp Audio 2026-11-16 at 09.26.53 (4).mp3,0.1406,asli,True,0.83
+manusia_penipuan,asli,WhatsApp Audio 2026-11-16 at 09.26.53 (5).mp3,0.3075,asli,True,0.77
+manusia_penipuan,asli,WhatsApp Audio 2026-11-16 at 09.26.53 (6).mp3,0.9461,asli,True,0.8
+manusia_penipuan,asli,WhatsApp Audio 2026-11-16 at 09.26.53 (7).mp3,0.617,asli,True,0.82
+manusia_penipuan,asli,WhatsApp Audio 2026-11-16 at 09.26.53 (8).mp3,0.9415,asli,True,0.81

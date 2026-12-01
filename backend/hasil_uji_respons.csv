@@ -1,0 +1,6 @@
+aksi,RT1,RT2,RT3,RT4,RT5,rata_rata_ms,berhasil
+Health check,0.01,0.01,0.02,0.02,0.02,13.3,5
+Proses chat dengan chatbot,GAGAL,GAGAL,GAGAL,GAGAL,GAGAL,0,0
+Verifikasi Link,1.81,1.61,1.99,1.51,1.54,1692.9,5
+Deteksi suara (/voice/check),0.89,0.87,0.85,0.89,0.91,882.7,5
+Analisis rekaman (/voice/analyze),6.19,3.40,2.93,2.82,2.91,3651.9,5

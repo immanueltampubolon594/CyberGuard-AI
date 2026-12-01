@@ -10,6 +10,7 @@
 // dan widget (varian "widget", selalu gelap).
 
 import { useEffect, useRef, useState, type Ref } from "react";
+import { createPortal } from "react-dom";
 import { Plus, Send, Loader2, X, AudioLines } from "lucide-react";
 
 interface Props {
@@ -101,6 +102,8 @@ export default function KotakInputChat({
   const [galat, setGalat] = useState("");
   const pembungkusRef = useRef<HTMLDivElement>(null);
   const fileRef = useRef<HTMLInputElement>(null);
+  const [sedangSeret, setSedangSeret] = useState(false);
+  const hitungSeret = useRef(0); // penghitung supaya sorotan tidak berkedip
 
   // Tutup menu saat klik di luar kotak atau menekan Escape
   useEffect(() => {
@@ -138,6 +141,67 @@ export default function KotakInputChat({
     setLampiran(file);
   };
 
+  // Drag and drop di seluruh jendela. "terbaru" menyimpan nilai terkini
+  // supaya pendengar (yang dipasang sekali) tidak memakai nilai usang.
+  const terbaru = useRef<{ pilihFile: (f: File | undefined) => void; sedangMemproses: boolean }>({
+    pilihFile: () => {},
+    sedangMemproses: false,
+  });
+  useEffect(() => {
+    terbaru.current = { pilihFile, sedangMemproses };
+  });
+
+  useEffect(() => {
+    const adaFile = (e: DragEvent) =>
+      !!e.dataTransfer && Array.from(e.dataTransfer.types).includes("Files");
+    // Abaikan kalau kotak input sedang tidak tampil (mis. widget tertutup)
+    const terlihat = () => (pembungkusRef.current?.getClientRects().length ?? 0) > 0;
+
+    const masuk = (e: DragEvent) => {
+      if (!adaFile(e) || !terlihat()) return;
+      e.preventDefault();
+      hitungSeret.current += 1;
+      if (!terbaru.current.sedangMemproses) setSedangSeret(true);
+    };
+    const diAtas = (e: DragEvent) => {
+      if (!adaFile(e) || !terlihat()) return;
+      e.preventDefault(); // wajib, kalau tidak drop ditolak browser
+      if (e.dataTransfer) {
+        e.dataTransfer.dropEffect = terbaru.current.sedangMemproses ? "none" : "copy";
+      }
+    };
+    const keluar = (e: DragEvent) => {
+      if (!adaFile(e) || !terlihat()) return;
+      hitungSeret.current = Math.max(0, hitungSeret.current - 1);
+      if (hitungSeret.current === 0) setSedangSeret(false);
+    };
+    const lepas = (e: DragEvent) => {
+      if (!adaFile(e) || !terlihat()) return;
+      e.preventDefault(); // cegah browser membuka file-nya di tab baru
+      hitungSeret.current = 0;
+      setSedangSeret(false);
+      if (terbaru.current.sedangMemproses) return;
+      const daftar = Array.from(e.dataTransfer?.files ?? []);
+      if (daftar.length > 1) {
+        setLampiran(null);
+        setGalat("Hanya satu file audio dalam sekali kirim.");
+        return;
+      }
+      terbaru.current.pilihFile(daftar[0]); // validasi sama seperti tombol +
+    };
+
+    window.addEventListener("dragenter", masuk);
+    window.addEventListener("dragover", diAtas);
+    window.addEventListener("dragleave", keluar);
+    window.addEventListener("drop", lepas);
+    return () => {
+      window.removeEventListener("dragenter", masuk);
+      window.removeEventListener("dragover", diAtas);
+      window.removeEventListener("dragleave", keluar);
+      window.removeEventListener("drop", lepas);
+    };
+  }, []);
+
   const kirim = () => {
     if (sedangMemproses) return;
     if (lampiran) {
@@ -152,6 +216,23 @@ export default function KotakInputChat({
 
   return (
     <div ref={pembungkusRef} className={g.kotak}>
+      {/* Lapisan layar penuh saat file diseret (di tengah layar, di atas semua elemen) */}
+      {sedangSeret &&
+        createPortal(
+          <div className="pointer-events-none fixed inset-0 z-[100] flex items-center justify-center bg-slate-950/70 p-4 backdrop-blur-md">
+            <div className="flex h-full w-full flex-col items-center justify-center gap-4 rounded-3xl border-2 border-dashed border-blue-500 bg-blue-500/5">
+              <div className="flex h-20 w-20 items-center justify-center rounded-3xl bg-blue-600/20 text-blue-400">
+                <AudioLines size={40} />
+              </div>
+              <p className="text-xl font-extrabold text-white">Letakkan file audio di sini</p>
+              <p className="text-sm font-semibold text-blue-200/80">
+                WAV, MP3, FLAC, M4A, OGG, atau OPUS • maksimal {UKURAN_MAKS_MB} MB
+              </p>
+            </div>
+          </div>,
+          document.body
+        )}
+
       {/* Menu tombol "+" (hanya satu pilihan) */}
       {menuTerbuka && (
         <div role="menu" className={g.menu}>
