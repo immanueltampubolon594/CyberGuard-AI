@@ -1,6 +1,10 @@
 # Jalankan FastAPI server
 import uvicorn
 
+# Menjalankan pekerjaan di latar belakang saat server menyala
+import threading
+from contextlib import asynccontextmanager
+
 # Load environment variable
 from dotenv import load_dotenv
 
@@ -17,15 +21,29 @@ from pydantic import BaseModel
 from routers import auth, chat, voice
 
 
-# Import service verifikasi URL
-from services.analyzer_service import analyze_url
+# Import service deskripsi link (fitur Verifikasi)
+from services.threat.link_info import deskripsikan_link
+
+# Database lokasi IP lokal untuk fitur Verifikasi (pengganti API ipwho.is)
+from services.threat import data_ip
 
 # Load file .env
 load_dotenv()
 
 
+# Saat server menyala: siapkan database lokasi IP di latar belakang.
+# Diunduh hanya bila belum ada atau sudah lebih dari 35 hari, jadi server tetap langsung siap.
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    threading.Thread(target=data_ip.perbarui, daemon=True).start()
+    yield
+
+
 # Inisialisasi aplikasi FastAPI
 app = FastAPI(
+
+    # Pekerjaan saat server menyala
+    lifespan=lifespan,
 
     # Nama backend system
     title="CyberGuard AI - Enterprise Security Backend",
@@ -94,32 +112,26 @@ def health_check():
     }
 
 
-# Endpoint verifikasi URL
+# Endpoint verifikasi URL 
+# Mengembalikan gambaran tentang link: jenis situs, negara server,
+# dan tanggal domain terdaftar.
 @app.post("/verify-link", tags=["Security Tools"])
 async def verify_link(data: URLRequest):
 
     try:
 
-        # Analisis ancaman URL
-        result = await analyze_url(data.url)
-
-        # Response hasil verifikasi
-        response = {
-            "success": True,
-            "url": data.url,
-            "risk": result
-        }
+        # Susun deskripsi link
+        info = await deskripsikan_link(data.url)
 
         # Log monitoring backend
-        score = result.get('score', 0)
-        level = result.get('level', 'UNKNOWN')
+        print(f"{data.url} → {info.get('kode_jenis')}")
 
-        print(
-            f"{data.url} → "
-            f"{score}% ({level})"
-        )
-
-        return response
+        # Response hasil
+        return {
+            "success": True,
+            "url": data.url,
+            "info": info
+        }
 
     except Exception as e:
 
@@ -130,32 +142,7 @@ async def verify_link(data: URLRequest):
         return {
             "success": False,
             "url": data.url,
-            "error": str(e),
-            "risk": {
-
-                # Default risk score
-                "score": 0,
-
-                # Default threat level
-                "level": "SAFE",
-
-                # Error detail
-                "reasons": [
-                    f"Error: {str(e)}"
-                ],
-
-                # Summary error
-                "summary": "Sistem mengalami masalah.",
-
-                # Rekomendasi user
-                "recommendation": "Silakan coba lagi.",
-
-                # Status validasi URL
-                "is_valid_url": None,
-
-                # Screenshot URL
-                "screenshot": None
-            }
+            "error": "Sistem mengalami masalah saat membaca link. Silakan coba lagi."
         }
 
 
@@ -176,4 +163,3 @@ if __name__ == "__main__":
         # Auto reload development
         reload=True
     )
-

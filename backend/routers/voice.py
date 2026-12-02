@@ -1,5 +1,5 @@
 # Endpoint suara:
-#   POST /voice/check   -> hanya deteksi suara asli/sintetis (XLS-R 300M beku + AASIST)
+#   POST /voice/check   -> hanya deteksi suara asli/sintetis (XLS-R 300M fine-tuning 6 lapisan + AASIST)
 #   POST /voice/analyze -> alur lengkap: deteksi suara + transkripsi + analisis isi (penipuan atau bukan)
 import os
 import sys
@@ -26,7 +26,7 @@ def _ambil_pendeteksi():
     # Model dimuat sekali saja, saat permintaan pertama
     global _pendeteksi
     if _pendeteksi is None:
-        from authenticity import PendeteksiKeaslian
+        from authenticity_ft import PendeteksiKeaslian   # model baru (fine-tuning 6 lapisan)
         _pendeteksi = PendeteksiKeaslian(folder_model=AKAR_VOICE / "models")
     return _pendeteksi
 

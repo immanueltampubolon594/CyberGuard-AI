@@ -1,0 +1,34 @@
+﻿No;Link;Kelompok;Jenis sebenarnya (kunci);Seharusnya tampil di Jenis Situs;Tampil di sistem;Dikenali dari;Penilaian;Sesuai harapan?;Tanggal terdaftar di sistem;Tanggal di WHOIS;Tanggal cocok?;Negara server di sistem;Negara di ipinfo.io;Negara cocok?;Catatan
+1;https://www.google.com;Situs populer;Mesin pencari;Layanan internet resmi;Layanan internet resmi;daftar situs populer;Benar;Ya;1997-09-15;1997-09-15;Ya;United States (US);US;Ya;
+2;https://id.wikipedia.org;Situs populer;Ensiklopedia;Layanan internet resmi;Layanan internet resmi;daftar situs populer;Benar;Ya;2001-01-13;2001-01-13;Ya;United States (US);SG;Tidak;
+3;https://www.detik.com;Situs populer;Situs berita;Situs berita resmi;Situs berita resmi;daftar situs populer;Benar;Ya;1998-05-29;1998-05-29;Ya;Indonesia (ID);ID;Ya;
+4;https://www.kompas.com;Situs populer;Situs berita;Situs berita resmi;Situs berita resmi;daftar situs populer;Benar;Ya;1995-12-18;1995-12-18;Ya;Singapore (SG);SG;Ya;
+5;https://www.tokopedia.com;Situs populer;Toko online;Toko online (e-commerce) resmi;Toko online (e-commerce) resmi;daftar situs populer;Benar;Ya;2008-05-30;2008-05-30;Ya;Indonesia (ID);ID;Ya;
+6;https://shopee.co.id;Situs populer;Toko online;Toko online (e-commerce) resmi;Toko online (e-commerce) resmi;daftar situs populer;Benar;Ya;2014-11-28;2014-11-28;Ya;Singapore (SG);ID;Tidak;
+7;https://www.bca.co.id;Situs populer;Bank;Bank resmi;Bank resmi;daftar situs populer;Benar;Ya;1997-03-29;1997-03-29;Ya;United States (US);US;Ya;
+8;https://www.youtube.com;Situs populer;Streaming video;Layanan streaming resmi;Layanan streaming resmi;daftar situs populer;Benar;Ya;2005-02-15;2005-02-15;Ya;United States (US);US;Ya;
+9;https://www.instagram.com;Situs populer;Media sosial;Media sosial resmi;Media sosial resmi;daftar situs populer;Benar;Ya;2004-06-04;2004-06-04;Ya;Singapore (SG);SG;Ya;
+10;https://www.gojek.com;Situs populer;Transportasi;Layanan transportasi dan perjalanan resmi;Layanan transportasi dan perjalanan resmi;daftar situs populer;Benar;Ya;2003-02-10;2003-02-10;Ya;Singapore (SG);SG;Ya;
+11;https://www.kemdikbud.go.id;Pemerintah & pendidikan;Situs pemerintah (tidak aktif);Situs pemerintah (tidak bisa dibuka saat ini);Situs pemerintah (tidak bisa dibuka saat ini);akhiran nama domain;Benar;Ya;2011-12-28;;;;;;
+12;https://www.komdigi.go.id;Pemerintah & pendidikan;Situs pemerintah;Situs pemerintah;Situs pemerintah;akhiran nama domain;Benar;Ya;2024-10-28;2024-10-28;Ya;Indonesia (ID);ID;Ya;
+13;https://www.bps.go.id;Pemerintah & pendidikan;Situs pemerintah;Situs pemerintah;Situs pemerintah;akhiran nama domain;Benar;Ya;2000-05-10;2000-05-10;Ya;Tersembunyi (Cloudflare);;;Memakai Cloudflare: lokasi asli tersembunyi, negara tidak dibandingkan
+14;https://jakarta.go.id;Pemerintah & pendidikan;Situs pemerintah daerah;Situs pemerintah;Situs pemerintah;akhiran nama domain;Benar;Ya;2000-05-10;2000-05-10;Ya;Indonesia (ID);ID;Ya;
+15;https://www.ui.ac.id;Pemerintah & pendidikan;Kampus;Situs lembaga pendidikan;Situs lembaga pendidikan;akhiran nama domain;Benar;Ya;1995-01-01;1995-01-01;Ya;Indonesia (ID);ID;Ya;
+16;https://ugm.ac.id;Pemerintah & pendidikan;Kampus;Situs lembaga pendidikan;Situs lembaga pendidikan;akhiran nama domain;Benar;Ya;1995-07-12;1995-07-12;Ya;Indonesia (ID);ID;Ya;
+17;https://www.itb.ac.id;Pemerintah & pendidikan;Kampus;Situs lembaga pendidikan;Situs lembaga pendidikan;akhiran nama domain;Benar;Ya;1995-05-18;1995-05-18;Ya;United States (US);US;Ya;
+18;https://binus.ac.id;Pemerintah & pendidikan;Kampus swasta;Situs lembaga pendidikan;Situs lembaga pendidikan;akhiran nama domain;Benar;Ya;1998-01-01;1998-01-01;Ya;Indonesia (ID);ID;Ya;
+19;https://adinusa.id;Di luar daftar;Platform kursus;*;Situs pendidikan atau kursus online;"kata ""bootcamp"" di judul atau deskripsi halaman";Benar;Ya;2020-05-27;2020-05-27;Ya;Tersembunyi (Cloudflare);;;Memakai Cloudflare: lokasi asli tersembunyi, negara tidak dibandingkan
+20;https://kumparan.com;Di luar daftar;Situs berita;*;Situs berita;"kata ""berita"" di judul atau deskripsi halaman";Benar;Ya;2016-02-02;2016-02-02;Ya;Singapore (SG);SG;Ya;
+21;https://www.tribunnews.com;Di luar daftar;Situs berita;*;Tidak diketahui (isi situs tidak bisa dibaca);;Tidak terbaca;Ya;2010-01-13;2010-01-13;Ya;Singapore (SG);SG;Ya;
+22;https://www.dicoding.com;Di luar daftar;Platform kursus;*;Jenis situs belum dikenali (tidak ditemukan ciri khusus);;Belum dikenali;Ya;2014-08-25;2014-08-25;Ya;United States (US);US;Ya;
+23;https://www.ruangguru.com;Di luar daftar;Bimbel online;*;Situs pendidikan atau kursus online;"kata ""bimbel"" di judul atau deskripsi halaman";Benar;Ya;2011-12-20;2011-12-20;Ya;Singapore (SG);SG;Ya;
+24;https://www.halodoc.com;Di luar daftar;Layanan kesehatan;*;Layanan kesehatan;"kata ""dokter"" di judul atau deskripsi halaman";Benar;Ya;2011-10-11;2011-10-11;Ya;Singapore (SG);SG;Ya;
+25;https://www.jne.co.id;Di luar daftar;Ekspedisi;*;Layanan pengiriman barang;"kata ""ekspedisi"" di judul atau deskripsi halaman";Benar;Ya;2007-10-11;2007-10-11;Ya;Indonesia (ID);ID;Ya;
+26;https://www.pln.co.id;Di luar daftar;BUMN listrik;*;Jenis situs belum dikenali (tidak ditemukan ciri khusus);;Belum dikenali;Ya;1998-05-04;1998-05-04;Ya;Indonesia (ID);ID;Ya;
+27;https://kai.id;Di luar daftar;BUMN kereta api;*;Layanan transportasi atau tiket perjalanan;"kata ""transportasi"" di judul atau deskripsi halaman";Benar;Ya;2016-11-17;2016-11-17;Ya;Indonesia (ID);ID;Ya;
+28;https://www.kompas.id;Di luar daftar;Situs berita;*;Jenis situs belum dikenali (tidak ditemukan ciri khusus);;Belum dikenali;Ya;2014-06-13;2014-06-13;Ya;Tersembunyi (Cloudflare);;;Memakai Cloudflare: lokasi asli tersembunyi, negara tidak dibandingkan
+29;https://www.microsoft.com;Uji link pendek;Layanan internet;Layanan internet resmi;Layanan internet resmi;daftar situs populer;Benar;Ya;1991-05-02;1991-05-02;Ya;Tersembunyi (Akamai);;;Memakai Akamai: lokasi asli tersembunyi, negara tidak dibandingkan
+30;https://www.reddit.com;Uji link pendek;Forum;*;Jenis situs belum dikenali (tidak ditemukan ciri khusus);;Belum dikenali;Ya;2005-04-29;2005-04-29;Ya;Tersembunyi (Fastly);;;Memakai Fastly: lokasi asli tersembunyi, negara tidak dibandingkan
+31;https://www.pinterest.com;Uji link pendek;Media sosial gambar;*;Jenis situs belum dikenali (tidak ditemukan ciri khusus);;Belum dikenali;Ya;2009-11-26;2009-11-26;Ya;Tersembunyi (Fastly);;;Memakai Fastly: lokasi asli tersembunyi, negara tidak dibandingkan
+34;https://youtu.be/jNQXAC9IVRw;Uji link pendek;Streaming video;Layanan streaming resmi;Layanan streaming resmi;daftar situs populer;Benar;Ya;2005-02-15;2005-02-15;Ya;Canada (CA);US;Tidak;Link pendek, dibuka ke youtube.com
+35;https://cyberguard-uji-tidak-ada-123456.com;Tidak bisa dijangkau;Domain tidak ada;Tidak Diketahui (domain tidak ditemukan);Tidak Diketahui;;Tidak terbaca;Ya;;;;;;;
